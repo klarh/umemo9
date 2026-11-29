@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- No inline script is allowed: handlers are delegated via data-* attributes
+       (see Main.js). connect-src allows any https origin because deck sources
+       can be arbitrary published-CSV URLs. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style; img-src * data: blob:; media-src * data: blob:; connect-src 'self' https:; frame-src https://accounts.google.com/gsi/; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="google-client-id" content="722240593413-rjbqnvp96el9na7j5ubsri2pi1ndopnu.apps.googleusercontent.com">
+  <title>umemo – Spaced-Repetition Flashcards</title>
+  <meta name="description" content="umemo is a free, privacy-first spaced-repetition flashcard app. All data stays in your browser; optionally sync across devices via Google Drive.">
+  <meta name="keywords" content="flashcards, spaced repetition, SRS, memorization, study, learning, offline, privacy">
+  <meta name="theme-color" content="#4a90d9">
+  <meta property="og:title" content="umemo – Spaced-Repetition Flashcards">
+  <meta property="og:description" content="Free, privacy-first spaced-repetition flashcards. Works offline. Optional Google Drive sync.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://klarh.github.io/umemo9/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <div id="app">
+    <main class="container">
+      <p style="text-align:center; color:#888; padding:3em;">Loading…</p>
+      <noscript><p style="text-align:center">umemo needs JavaScript enabled.</p></noscript>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
